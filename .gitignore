@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Secrets & local TLS certs
+.env
+*.pem
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & local artifacts
+logs/
+*.log
+conversation_log.txt
+
+# Cache & coverage
+.pytest_cache/
+.cache/
+.early.coverage
+.coverage
+.coverage.*
+.python-version
