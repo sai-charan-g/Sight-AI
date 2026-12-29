@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦯 Visiona AI
+# Sight AI
 
 ### Intelligent Assistive Navigation for the Visually Impaired
 
@@ -18,9 +18,9 @@
 
 ## Overview 🚀
 
-Visiona AI is a real-time assistive navigation platform for blind and visually impaired users. It processes live camera feeds, detects and tracks surrounding objects, estimates distance from a single RGB camera, and delivers concise spoken guidance — entirely hands-free.
+Sight AI is a real-time assistive navigation platform for blind and visually impaired users. It processes live camera feeds, detects and tracks surrounding objects, estimates distance from a single RGB camera, and delivers concise spoken guidance — entirely hands-free.
 
-Users speak naturally; Visiona listens, reasons, and responds with context-aware audio.
+Users speak naturally; Sight listens, reasons, and responds with context-aware audio.
 
 No stereo cameras. No LiDAR. No custom sensors. Just a standard RGB camera and a modern laptop.
 
@@ -113,7 +113,7 @@ No stereo cameras. No LiDAR. No custom sensors. Just a standard RGB camera and a
 ## Project Structure
 
 ```
-VISIONA/
+Sight/
 ├── main.py                         Entry point — camera feeds, main loop, PTT
 ├── core/
 │   ├── config.py                   All settings — single source of truth
@@ -237,8 +237,8 @@ VISIONA/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/yourname/visiona.git
-cd visiona
+git clone https://github.com/yourname/sight.git
+cd sight
 ```
 
 **2. Install dependencies**
