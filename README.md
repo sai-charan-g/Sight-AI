@@ -432,14 +432,6 @@ Every session saved to `logs/session_YYYYMMDD_HHMMSS.jsonl`:
 - [x] Contextual goal arrival notifications & LLM guidance
 - [x] Step-based spatial tracking for noise elimination
 - [ ] Thinking of adding the Graph approach
-
-## Authors
-
-**Name:** Paavan Siri Vardhan Narava  
-**Email:** naravapaavansirivardhan@gmail.com
-
-**Name:** Madhav Mandalreddy   
-**Email:** madhavmandalreddy8881@gmail.com
  
 ---
 
